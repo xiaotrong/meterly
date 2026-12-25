@@ -1,0 +1,62 @@
+name: Bug 报告
+description: 报告一个可复现的问题
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        请先确认这是代码问题而不是服务方接口变化，并跑过最新版本。
+        **不要在 Issue 里贴任何 API Key、Cookie、Token 或未脱敏日志。**
+  - type: dropdown
+    id: platform
+    attributes:
+      label: 平台
+      options:
+        - Android
+        - iOS
+    validations:
+      required: true
+  - type: dropdown
+    id: service
+    attributes:
+      label: 相关服务
+      options:
+        - DeepSeek
+        - OpenCode Go
+        - CommandCode
+        - Codex / ChatGPT
+        - Claude Code
+        - Ollama
+        - 不特指某个服务 / 框架本身
+    validations:
+      required: true
+  - type: input
+    id: app-version
+    attributes:
+      label: App 版本
+      description: 设置页「关于」里的版本号（如 1.0.5）
+      placeholder: "1.0.x"
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: 复现步骤
+      description: 写清走过的页面与操作；如与凭据状态有关，只写「已配置/未配置」，不要贴凭据内容。
+      placeholder: |
+        1. …
+        2. …
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 期望结果 vs 实际结果
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: 脱敏后的相关日志或截图（可选）
+      description: 只贴脱敏内容；应用内调试日志已自动脱敏，但仍请检查一遍。

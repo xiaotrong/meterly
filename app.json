@@ -1,0 +1,59 @@
+{
+  "expo": {
+    "name": "Meterly",
+    "slug": "rainy-token",
+    "version": "1.0.5",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "scheme": "rainytoken",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.rainytoken.app",
+      "buildNumber": "6"
+    },
+    "android": {
+      "package": "com.rainytoken.app",
+      "versionCode": 6,
+      "allowBackup": false,
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#FFFFFF"
+      },
+      "predictiveBackGestureEnabled": true
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-secure-store",
+      "expo-sqlite",
+      "expo-web-browser",
+      "expo-localization",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/splash-icon.png",
+          "resizeMode": "contain",
+          "backgroundColor": "#FFFFFF"
+        }
+      ],
+      "expo-status-bar",
+      [
+        "@react-native-community/datetimepicker",
+        {
+          "android": {
+            "materialVersion": "3"
+          }
+        }
+      ],
+      "expo-background-task",
+      "./plugins/withStripPermissions.js",
+      "./plugins/withReleaseSigning.js"
+    ],
+    "experiments": {
+      "typedRoutes": false
+    }
+  }
+}

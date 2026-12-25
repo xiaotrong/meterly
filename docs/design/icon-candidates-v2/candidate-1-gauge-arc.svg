@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" aria-label="Candidate 1: gauge arc with needle">
+  <rect width="1024" height="1024" fill="#FFFFFF"/>
+  <!-- 270-degree gauge arc, gap at bottom -->
+  <circle cx="512" cy="512" r="330" fill="none" stroke="#111114" stroke-width="88" stroke-linecap="round" stroke-dasharray="1555 518" transform="rotate(135 512 512)"/>
+  <!-- needle pointing upper right -->
+  <line x1="512" y1="512" x2="647" y2="351" stroke="#111114" stroke-width="64" stroke-linecap="round"/>
+  <circle cx="512" cy="512" r="58" fill="#111114"/>
+</svg>
