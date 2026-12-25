@@ -1,8 +1,10 @@
 # Meterly
 
-本机优先的 AI 余额与用量配额查询：DeepSeek、OpenCode Go、CommandCode、Codex / ChatGPT、Claude Code、Ollama 六个服务，iOS + Android 一屏看清。
+**CommandCode 余额与额度查询（Android / iOS 客户端）**，同时支持 DeepSeek、OpenCode Go、Codex / ChatGPT、Claude Code、Ollama —— 六个服务的余额、5 小时 / 周 / 月配额窗口、用量图表与请求明细，一屏看清。凭据只存本机，无账号系统、无云同步、无 analytics。
 
-Meterly 是原项目 [CATMIAOZHI/Rainytoken](https://github.com/CATMIAOZHI/Rainytoken)（Kotlin / Jetpack Compose，MIT）的 React Native（Expo）双端重写。凭据只存本机，无账号系统、无云同步、无 analytics。
+Meterly 是原项目 [CATMIAOZHI/Rainytoken](https://github.com/CATMIAOZHI/Rainytoken)（Kotlin / Jetpack Compose，MIT）的 React Native（Expo）双端重写。
+
+> 搜索关键词：CommandCode 余额 / CommandCode 额度 / CommandCode usage / CommandCode quota / Codex 额度 / Claude Code 配额 / DeepSeek 余额 / AI 用量看板。
 
 ![用量页：Token 活动热力图与统计](docs/screenshots/readme/01-usage-activity.png)
 ![用量页：成本、请求与 Token 图表](docs/screenshots/readme/02-usage-charts.png)
